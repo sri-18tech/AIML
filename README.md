@@ -1,0 +1,1 @@
+# just for 1 year aiml students
